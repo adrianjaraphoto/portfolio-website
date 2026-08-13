@@ -43,7 +43,7 @@ const photoDatabase = [
     },
      {
       id: 6,
-      filename: "AdrianJaramillo-Julian&Alexa-proposal24.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal6.webp",
       rawFilename: "AdrianJaramilloPortraits-raw6.webp",
       title: "Proposal",
       description: "Julián & Alexa - 26-07-2026",
@@ -51,7 +51,7 @@ const photoDatabase = [
     },
     {
       id: 7,
-      filename: "AdrianJaramillo-Julian&Alexa-proposal21.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal7.webp",
       rawFilename: "AdrianJaramilloPortraits-raw7.webp",
       title: "Proposal",
       description: "Julián & Alexa - 26-07-2026",
@@ -59,7 +59,7 @@ const photoDatabase = [
     },
     {
       id: 8,
-      filename: "AdrianJaramillo-Julian&Alexa-proposal22.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal9.webp",
       rawFilename: "AdrianJaramilloPortraits-raw8.webp",
       title: "Proposal",
       description: "Julián & Alexa - 26-07-2026",
@@ -67,7 +67,7 @@ const photoDatabase = [
     },
     {
       id: 9,
-      filename: "AdrianJaramillo-Julian&Alexa-proposal23.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal10.webp",
       rawFilename: "AdrianJaramilloPortraits-raw9.webp",
       title: "Proposal",
       description: "Julián & Alexa - 26-07-2026",
@@ -75,7 +75,7 @@ const photoDatabase = [
     },
     {
       id: 10,
-      filename: "AdrianJaramillo-Julian&Alexa-proposal25.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal12.webp",
       rawFilename: "AdrianJaramilloPortraits-raw10.webp",
       title: "Proposal",
       description: "Julián & Alexa - 26-07-2026",
@@ -83,7 +83,7 @@ const photoDatabase = [
     },
     {
       id: 11,
-      filename: "AdrianJaramillo-Julian&Alexa-proposal10.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal15.webp",
       rawFilename: "AdrianJaramilloPortraits-raw11.webp",
       title: "Proposal",
       description: "Julián & Alexa - 26-07-2026",
@@ -107,7 +107,7 @@ const photoDatabase = [
     },
     {
       id: 14,
-      filename: "AdrianJaramillo-Julian&Alexa-proposal15.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal21.webp",
       rawFilename: "AdrianJaramilloPortraits-raw14.webp",
       title: "Proposal",
       description: "Julián & Alexa - 26-07-2026",
@@ -115,7 +115,7 @@ const photoDatabase = [
     },
     {
       id: 15,
-      filename: "AdrianJaramillo-Julian&Alexa-proposal6.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal22.webp",
       rawFilename: "AdrianJaramilloPortraits-raw15.webp",
       title: "Proposal",
       description: "Julián & Alexa - 26-07-2026",
@@ -123,7 +123,7 @@ const photoDatabase = [
     },
     {
       id: 16,
-      filename: "AdrianJaramillo-Julian&Alexa-proposal9.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal23.webp",
       rawFilename: "AdrianJaramilloPortraits-raw16.webp",
       title: "Proposal",
       description: "Julián & Alexa - 26-07-2026",
@@ -131,7 +131,7 @@ const photoDatabase = [
     },
     {
       id: 17,
-      filename: "AdrianJaramillo-Julian&Alexa-proposal7.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal24.webp",
       rawFilename: "AdrianJaramilloPortraits-raw17.webp",
       title: "Proposal",
       description: "Julián & Alexa - 26-07-2026",
@@ -139,13 +139,13 @@ const photoDatabase = [
     },
     {
       id: 18,
-      filename: "AdrianJaramillo-Julian&Alexa-proposal24.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal25.webp",
       rawFilename: "AdrianJaramilloPortraits-raw18.webp",
-      title: "Pigeon Flight",
+      title: "Proposal",
       description: "Julián & Alexa - 26-07-2026",
       hasRaw: false
     },
-    {
+    /* {
       id: 19,
       filename: "AdrianJaramillo-Julian&Alexa-proposal24.webp",
       rawFilename: "AdrianJaramilloPortraits-raw19.webp",
@@ -153,7 +153,7 @@ const photoDatabase = [
       description: "Julián & Alexa - 26-07-2026",
       hasRaw: false
     },
-    /* {
+    {
       id: 20,
       filename: "AdrianJaramilloPortraits20.webp",
       rawFilename: "AdrianJaramilloPortraits-raw20.webp",
