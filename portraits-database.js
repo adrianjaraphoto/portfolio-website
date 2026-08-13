@@ -41,119 +41,119 @@ const photoDatabase = [
       description: "A woman in a trench coat holding a smartphone is framed by golden autumn leaves near the Gallia tram station in Strasbourg.",
       hasRaw: false
     },
-    /* {
+     {
       id: 6,
-      filename: "AdrianJaramilloPortraits6.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal24.webp",
       rawFilename: "AdrianJaramilloPortraits-raw6.webp",
-      title: "Café Corner",
-      description: "Patrons enjoying espresso outside a corner café in the Krutenau district, framed by overhanging ivy.",
-      hasRaw: true
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
+      hasRaw: false
     },
     {
       id: 7,
-      filename: "AdrianJaramilloPortraits7.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal21.webp",
       rawFilename: "AdrianJaramilloPortraits-raw7.webp",
-      title: "Parliament Geometry",
-      description: "Modern architectural lines and glass reflections at the European Parliament building.",
-      hasRaw: true
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
+      hasRaw: false
     },
     {
       id: 8,
-      filename: "AdrianJaramilloPortraits8.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal22.webp",
       rawFilename: "AdrianJaramilloPortraits-raw8.webp",
-      title: "Orangerie Autumn",
-      description: "Golden hour light filtering through the yellowing leaves along the pathways of Parc de l'Orangerie.",
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
       hasRaw: false
     },
     {
       id: 9,
-      filename: "AdrianJaramilloPortraits9.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal23.webp",
       rawFilename: "AdrianJaramilloPortraits-raw9.webp",
-      title: "Tramway Mist",
-      description: "A modern tram emerging from a heavy winter fog crossing the Place de la République.",
-      hasRaw: true
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
+      hasRaw: false
     },
     {
       id: 10,
-      filename: "AdrianJaramilloPortraits10.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal25.webp",
       rawFilename: "AdrianJaramilloPortraits-raw10.webp",
-      title: "Gutenberg Musician",
-      description: "A Portraits violinist silhouetted against the brightly lit carousel at Place Gutenberg.",
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
       hasRaw: true
     },
     {
       id: 11,
-      filename: "AdrianJaramilloPortraits11.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal10.webp",
       rawFilename: "AdrianJaramilloPortraits-raw11.webp",
-      title: "Kammerzell Details",
-      description: "Close-up of the ornate wooden carvings and bottle-glass windows of the historic Maison Kammerzell.",
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
       hasRaw: false
     },
     {
       id: 12,
-      filename: "AdrianJaramilloPortraits12.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal17.webp",
       rawFilename: "AdrianJaramilloPortraits-raw12.webp",
-      title: "Evening Rain",
-      description: "Neon signs reflecting off deep puddles in a narrow alleyway after a sudden downpour.",
-      hasRaw: true
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
+      hasRaw: false
     },
     {
       id: 13,
-      filename: "AdrianJaramilloPortraits13.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal18.webp",
       rawFilename: "AdrianJaramilloPortraits-raw13.webp",
-      title: "Window Baker",
-      description: "A local artisan dusting flour over fresh baguettes, captured through a slightly fogged bakery window.",
-      hasRaw: true
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
+      hasRaw: false
     },
     {
       id: 14,
-      filename: "AdrianJaramilloPortraits14.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal15.webp",
       rawFilename: "AdrianJaramilloPortraits-raw14.webp",
-      title: "St. Paul Spires",
-      description: "The twin spires of St. Paul's Church rising dramatically against a moody, overcast sky.",
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
       hasRaw: false
     },
     {
       id: 15,
-      filename: "AdrianJaramilloPortraits15.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal6.webp",
       rawFilename: "AdrianJaramilloPortraits-raw15.webp",
-      title: "Batorama Passing",
-      description: "Tourists peering out from the glass roof of a Batorama boat sliding down the Ill river.",
-      hasRaw: true
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
+      hasRaw: false
     },
     {
       id: 16,
-      filename: "AdrianJaramilloPortraits16.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal9.webp",
       rawFilename: "AdrianJaramilloPortraits-raw16.webp",
-      title: "Neustadt Grandeur",
-      description: "The wide, imposing German imperial architecture of the Neustadt district bathed in harsh sunlight.",
-      hasRaw: true
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
+      hasRaw: false
     },
     {
       id: 17,
-      filename: "AdrianJaramilloPortraits17.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal7.webp",
       rawFilename: "AdrianJaramilloPortraits-raw17.webp",
-      title: "Hidden Courtyard",
-      description: "A quiet, secluded courtyard in the historical center, featuring an ancient well and creeping vines.",
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
       hasRaw: false
     },
     {
       id: 18,
-      filename: "AdrianJaramilloPortraits18.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal24.webp",
       rawFilename: "AdrianJaramilloPortraits-raw18.webp",
       title: "Pigeon Flight",
-      description: "A flock of pigeons scattering abruptly in front of the ornate sandstone arches of the cathedral.",
-      hasRaw: true
+      description: "Julián & Alexa - 26-07-2026",
+      hasRaw: false
     },
     {
       id: 19,
-      filename: "AdrianJaramilloPortraits19.webp",
+      filename: "AdrianJaramillo-Julian&Alexa-proposal24.webp",
       rawFilename: "AdrianJaramilloPortraits-raw19.webp",
-      title: "Botanical Glass",
-      description: "Condensation on the inside of the tropical greenhouse at the University Botanical Gardens.",
-      hasRaw: true
+      title: "Proposal",
+      description: "Julián & Alexa - 26-07-2026",
+      hasRaw: false
     },
-    {
+    /* {
       id: 20,
       filename: "AdrianJaramilloPortraits20.webp",
       rawFilename: "AdrianJaramilloPortraits-raw20.webp",
