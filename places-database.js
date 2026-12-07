@@ -127,7 +127,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw16.webp",
       title: "Blur",
       description: "A blurred cyclist crosses the road in front of historic buildings and a distant spire at Pont de la Fonderie.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 17,
