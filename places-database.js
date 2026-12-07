@@ -7,7 +7,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw1.webp",
       title: "Sunset",
       description: "Two people walk along a narrow path at Quai du Général Koenig as the setting sun reflects off the river water.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 2,
@@ -15,7 +15,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw2.webp",
       title: "Ornate",
       description: "A black and white shot focuses on an ornate street lamp overlooking the water at Écluse A de la Petite France.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 3,
@@ -23,7 +23,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw3.webp",
       title: "Neon",
       description: "A long exposure captures the blurred motion of a CTS tram passing vibrant neon signs at the Vox cinema.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 4,
@@ -39,7 +39,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw5.webp",
       title: "Swan",
       description: "A couple walks along the riverbank in Petite France, Strasbourg while a white swan glides through the water below.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 6,
@@ -47,7 +47,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw6.webp",
       title: "Historic Waterfront",
       description: "A wide view from Pont Royal captures the Ill river, tour boats, and the historic skyline near Gallia station.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 7,
@@ -55,7 +55,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw7.webp",
       title: "Golden",
       description: "A person walks toward a bridge at Presqu'île André Malraux during a warm sunset that illuminates the trees.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 8,
@@ -63,7 +63,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw8.webp",
       title: "Cockpit",
       description: "A close up shot through a car window shows the steering wheel and dashboard of a red vehicle parked in Strasbourg.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 9,
@@ -71,7 +71,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw9.webp",
       title: "Underground",
       description: "A person in a yellow jacket descends an escalator at the Gare Centrale Strasbourg station under cool blue lighting.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 10,
@@ -103,7 +103,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw13.webp",
       title: "Scooter",
       description: "A rider on an electric scooter travels toward a bright sunset on Quai Saint Thomas.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 14,
@@ -159,7 +159,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw20.webp",
       title: "Dockside",
       description: "Two people sit on the ground at Presqu'île André Malraux watching the sunset reflect on the water.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 21,
@@ -167,7 +167,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw21.webp",
       title: "Foggy",
       description: "The red sandstone spire of the Strasbourg Cathedral fades into a thick blue mist.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 22,
@@ -183,7 +183,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw23.webp",
       title: "Badge",
       description: "A close focus highlights the silver Mazda logo on the hood of a red vehicle in Centre Ville.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 24,
@@ -191,7 +191,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw24.webp",
       title: "Symmetry",
       description: "Symmetrical architecture frames a traveler walking up the stairs between two escalators at Gare Centrale.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 25,
@@ -199,7 +199,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw25.webp",
       title: "Cockpit II",
       description: "A view through a car window reveals the interior of a vehicle parked in Centre Ville.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 26,
@@ -207,7 +207,7 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw26.webp",
       title: "Kléber Refelection",
       description: "A person walks across the damp pavement in Place Kléber as the skyline reflects in a puddle.",
-      hasRaw: true
+      hasRaw: false
     },
     {
       id: 27,
@@ -215,6 +215,6 @@ const photoDatabase = [
       rawFilename: "AdrianJaramilloStreet-raw27.webp",
       title: "Dominicains",
       description: "A man in a newsboy cap walks through a narrow passage toward the street on Rue des Dominicains.",
-      hasRaw: true
+      hasRaw: false
     },
 ];
