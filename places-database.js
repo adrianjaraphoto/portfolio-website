@@ -217,4 +217,68 @@ const photoDatabase = [
       description: "A man in a newsboy cap walks through a narrow passage toward the street on Rue des Dominicains.",
       hasRaw: false
     },
+    {
+      id: 28,
+      filename: "AdrianJaramilloStreet28.webp",
+      rawFilename: "AdrianJaramilloStreet-raw28.webp",
+      title: "Dominicains",
+      description: "A man in a newsboy cap walks through a narrow passage toward the street on Rue des Dominicains.",
+      hasRaw: false
+    },
+    {
+      id: 27,
+      filename: "AdrianJaramilloStreet29.webp",
+      rawFilename: "AdrianJaramilloStreet-raw27.webp",
+      title: "Dominicains",
+      description: "A man in a newsboy cap walks through a narrow passage toward the street on Rue des Dominicains.",
+      hasRaw: false
+    },
+    {
+      id: 27,
+      filename: "AdrianJaramilloStreet30.webp",
+      rawFilename: "AdrianJaramilloStreet-raw27.webp",
+      title: "Dominicains",
+      description: "A man in a newsboy cap walks through a narrow passage toward the street on Rue des Dominicains.",
+      hasRaw: false
+    },
+    {
+      id: 27,
+      filename: "AdrianJaramilloStreet31.webp",
+      rawFilename: "AdrianJaramilloStreet-raw27.webp",
+      title: "Dominicains",
+      description: "A man in a newsboy cap walks through a narrow passage toward the street on Rue des Dominicains.",
+      hasRaw: false
+    },
+    {
+      id: 27,
+      filename: "AdrianJaramilloStreet32.webp",
+      rawFilename: "AdrianJaramilloStreet-raw27.webp",
+      title: "Dominicains",
+      description: "A man in a newsboy cap walks through a narrow passage toward the street on Rue des Dominicains.",
+      hasRaw: false
+    },
+    {
+      id: 27,
+      filename: "AdrianJaramilloStreet33.webp",
+      rawFilename: "AdrianJaramilloStreet-raw27.webp",
+      title: "Dominicains",
+      description: "A man in a newsboy cap walks through a narrow passage toward the street on Rue des Dominicains.",
+      hasRaw: false
+    },
+    {
+      id: 27,
+      filename: "AdrianJaramilloStreet34.webp",
+      rawFilename: "AdrianJaramilloStreet-raw27.webp",
+      title: "Dominicains",
+      description: "A man in a newsboy cap walks through a narrow passage toward the street on Rue des Dominicains.",
+      hasRaw: false
+    },
+    {
+      id: 27,
+      filename: "AdrianJaramilloStreet35.webp",
+      rawFilename: "AdrianJaramilloStreet-raw27.webp",
+      title: "Dominicains",
+      description: "A man in a newsboy cap walks through a narrow passage toward the street on Rue des Dominicains.",
+      hasRaw: false
+    },
 ];
